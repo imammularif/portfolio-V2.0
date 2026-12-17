@@ -16,7 +16,7 @@ For me, Portfolio V2.0 is more than a website redesign. It is a continuation of 
 
 ## 1. Project Overview
 
-**Imammul Arif — Portfolio V2.0** is a personal portfolio website developed to present my professional background, work experience, technical skills, and project documentation.
+**Imammul Arif - Portfolio V2.0** is a personal portfolio website developed to present my professional background, work experience, technical skills, and project documentation.
 
 The website is designed to provide an accessible and organized overview of my professional journey, with a focus on:
 
