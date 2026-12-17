@@ -1,4 +1,4 @@
-# IMAMMUL ARIF — PORTFOLIO V2.0
+# IMAMMUL ARIF - PORTFOLIO V2.0
 
 **Personal Portfolio Website | Product Operations · Data Analytics · SQL Specialist**
 
