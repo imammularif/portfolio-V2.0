@@ -8,7 +8,7 @@ Portfolio V2.0 is a continuation of my first personal portfolio, [My Portfolio 1
 
 As I continued learning and gaining professional experience, I realized that my previous portfolio still had room for improvement. Although it established the foundation of my personal digital presence, I wanted a platform that could better represent my professional growth, technical capabilities, projects, and evolving career direction.
 
-That is why I started Portfolio V2.0 — not to leave my previous work behind, but to build upon it. This version represents my effort to strengthen the overall presentation, improve the user experience, refine the responsive interface, and create a more complete representation of my professional journey.
+That is why I started Portfolio V2.0 - not to leave my previous work behind, but to build upon it. This version represents my effort to strengthen the overall presentation, improve the user experience, refine the responsive interface, and create a more complete representation of my professional journey.
 
 For me, Portfolio V2.0 is more than a website redesign. It is a continuation of what I started, a reflection of what I have learned, and a commitment to keep improving both my work and myself as a technology professional.
 
@@ -29,7 +29,7 @@ The website is designed to provide an accessible and organized overview of my pr
 - Contact Information
 
 **Project Version:** V2.0  
-**Project Status:** Existing Website — UI/UX Refinement & Documentation
+**Project Status:** Existing Website - UI/UX Refinement & Documentation
 
 **Live Website:**  
 https://imammularif.github.io/portfolio-V2.0/
