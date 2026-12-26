@@ -1,5 +1,15 @@
 # IMAMMUL ARIF - PORTFOLIO V2.0
 
+<p align="center">
+  <img src="docs/portfolio-light.png" width="100%" alt="Imammul Arif Portfolio V2.0 — Light Mode">
+</p>
+
+<p align="center">
+  <em>Personal Portfolio Website · Product Operations · Data Analytics · SQL Specialist</em>
+</p>
+
+---
+
 **Personal Portfolio Website | Product Operations · Data Analytics · SQL Specialist**
 
 A personal portfolio website showcasing my professional identity, career journey, technical capabilities, projects, education, and continuous development in technology.
